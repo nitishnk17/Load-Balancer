@@ -2,7 +2,6 @@
 
 [![C++](https://img.shields.io/badge/C++-17-blue.svg)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ## Table of Contents
 
@@ -518,7 +517,5 @@ We worked together on all aspects of the project, from design and implementation
 
 ---
 
-**Course**: Advanced Computer Networks
-**Assignment**: Part B - Load Balancer Implementation
 
 
