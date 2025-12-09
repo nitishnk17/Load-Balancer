@@ -1,0 +1,418 @@
+=== Client Configuration ===
+Server: 127.0.0.1:9004
+Client threads: 8
+============================
+
+
+=== Running Test Mode ===
+Client threads: 8
+Requests per thread: 50
+Test files: 12
+========================
+
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT small.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT medium_2.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT small.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT small_3.txt - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT medium_2.txt - SUCCESS
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT small_3.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] PUT small.txt - SUCCESS
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] GET large_3.txt - SUCCESS (5000 lines)
+[Client] GET xlarge_1.txt - SUCCESS (10000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] PUT small_3.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] PUT large_3.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT large_3.txt - SUCCESS
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT small.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] PUT medium_1.txt - SUCCESS
+[Client] PUT .DS_Store - SUCCESS
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT xlarge_1.txt - SUCCESS
+[Client] PUT large_2.txt - SUCCESS
+[Client] PUT small_2.txt - SUCCESS
+[Client] PUT small_1.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] PUT medium_1.txt - SUCCESS
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT medium_2.txt - SUCCESS
+[Client] GET .DS_Store - SUCCESS (1 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] PUT large_3.txt - SUCCESS
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] GET small_3.txt - SUCCESS (50 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET small.txt - SUCCESS (4 lines)
+[Client] PUT medium_3.txt - SUCCESS
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] GET large_1.txt - SUCCESS (1000 lines)
+[Client] PUT large_1.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+[Client] GET medium_3.txt - SUCCESS (500 lines)
+[Client] GET medium_1.txt - SUCCESS (100 lines)
+[Client] PUT .DS_Store - SUCCESS
+[Client] GET large_2.txt - SUCCESS (2000 lines)
+[Client] GET medium_2.txt - SUCCESS (200 lines)
+[Client] GET small_1.txt - SUCCESS (10 lines)
+[Client] PUT small_2.txt - SUCCESS
+[Client] GET small_2.txt - SUCCESS (20 lines)
+
+=== Test Complete ===
+Total time: 15867 ms
+Total requests: 400
+====================
+

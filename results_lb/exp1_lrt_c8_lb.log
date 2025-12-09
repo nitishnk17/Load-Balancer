@@ -1,0 +1,77 @@
+=== Load Balancer Configuration ===
+IP: 127.0.0.1
+Port: 8000
+Algorithm: Least Response Time
+Backends:
+  Backend 1: 127.0.0.1:9001
+  Backend 2: 127.0.0.1:9002
+  Backend 3: 127.0.0.1:9003
+  Backend 4: 127.0.0.1:9004
+===================================
+
+[LB] Listening on 127.0.0.1:8000
+[LB] Press Ctrl+C to stop...
+
+[LB] Acceptor thread started
+[HealthChecker] Started
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.411958 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.201959 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.19025 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.186459 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.745875 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.336292 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.323208 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.31125 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.674459 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.34975 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.333625 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.294709 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.219583 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.173875 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.163375 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 308.972 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.448209 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.269125 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.403875 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 436.62 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.258459 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.166917 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.172917 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 237.706 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 4.99767 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 3.564 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 6.52779 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 531.865 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.362333 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.1605 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.151458 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 276.312 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.420125 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.242125 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.220333 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 233.844 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.404375 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.177792 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.177708 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.161917 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.707125 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.345041 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.326292 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.332625 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.714042 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.311833 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.339167 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.229417 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.686333 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.310583 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.346542 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.316583 ms
+[HealthCheck] Backend 1 (127.0.0.1:9001) RTT: 0.70725 ms
+[HealthCheck] Backend 2 (127.0.0.1:9002) RTT: 0.30925 ms
+[HealthCheck] Backend 3 (127.0.0.1:9003) RTT: 0.369417 ms
+[HealthCheck] Backend 4 (127.0.0.1:9004) RTT: 0.857042 ms
+
+[LB] Received signal 2, shutting down...
+[LB] Acceptor thread exiting
+[HealthChecker] Stopped
+[LB] Shutdown complete
